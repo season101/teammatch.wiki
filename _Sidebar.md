@@ -1,5 +1,8 @@
 **[Home](Home)**
 
+**Reference**
+- [Glossary](Glossary)
+
 **Product**
 - [Product Requirements](Product-Requirements)
 - [Use Cases](Use-Cases)
