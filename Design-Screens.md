@@ -9,7 +9,7 @@ Wireframes for every screen at phone (375px) and desktop (1440px), with their ke
 ## Public
 | # | Screen | Wireframe | Pattern |
 |---|---|---|---|
-| 1 | Landing | [01-landing.png](docs/design/screens/img/01-landing.png) | |
+| 1 | Landing | [01-landing.png](docs/design/screens/img/01-landing.png) | [feedback states](Pattern-Feedback-States#splash) (splash) |
 | 2 | Sign in | [02-sign-in.png](docs/design/screens/img/02-sign-in.png) | [forms](Pattern-Forms) |
 | 3 | Sign up | [03-sign-up.png](docs/design/screens/img/03-sign-up.png) | [forms](Pattern-Forms) |
 | 4 | Verify email | [04-verify-email.png](docs/design/screens/img/04-verify-email.png) | [forms](Pattern-Forms) |
