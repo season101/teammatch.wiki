@@ -1,0 +1,63 @@
+# Screens
+
+Wireframes for every screen at phone (375px) and desktop (1440px), with their key states. They're greyscale on purpose: they fix layout, content and behaviour, while colour and type come from the [foundations](https://github.com/season101/teammatch/tree/main/docs/design/foundations). Each image has a header with the screen's purpose, primary action and desktop keys.
+
+- **Flows:** [flows.md](Design-User-Flows) shows how the screens connect.
+- **Interactive board:** open [wireframes.html](https://github.com/season101/teammatch/blob/main/docs/design/screens/wireframes.html) in a browser (it works offline) to browse every screen with a Phone / Desktop toggle.
+- **Building one:** find the screen below, open its image, then read the pattern listed next to it.
+
+## Public
+| # | Screen | Wireframe | Pattern |
+|---|---|---|---|
+| 1 | Landing | [01-landing.png](docs/design/screens/img/01-landing.png) | |
+| 2 | Sign in | [02-sign-in.png](docs/design/screens/img/02-sign-in.png) | [forms](Pattern-Forms) |
+| 3 | Sign up | [03-sign-up.png](docs/design/screens/img/03-sign-up.png) | [forms](Pattern-Forms) |
+| 4 | Verify email | [04-verify-email.png](docs/design/screens/img/04-verify-email.png) | [forms](Pattern-Forms) |
+
+## Onboarding
+| # | Screen | Wireframe | Pattern |
+|---|---|---|---|
+| 5 | Team rules | [05-team-rules.png](docs/design/screens/img/05-team-rules.png) | [forms](Pattern-Forms#onboarding-order) |
+| 6 | Profile setup | [06-profile-setup.png](docs/design/screens/img/06-profile-setup.png) | [forms](Pattern-Forms#phone-vs-desktop) |
+| 7 | First deck, coach marks | [07-first-deck-coach-marks.png](docs/design/screens/img/07-first-deck-coach-marks.png) | [swipe deck](Pattern-Swipe-Deck#first-visit) |
+
+## Candidate
+| # | Screen | Wireframe | Pattern |
+|---|---|---|---|
+| 8 | Discover deck | [08-discover-deck.png](docs/design/screens/img/08-discover-deck.png) | [swipe deck](Pattern-Swipe-Deck) |
+| 9 | Role details | [09-role-details-expanded.png](docs/design/screens/img/09-role-details-expanded.png) | [swipe deck](Pattern-Swipe-Deck) |
+| 10 | Apply with a note | [10-apply-with-a-note.png](docs/design/screens/img/10-apply-with-a-note.png) | [swipe deck](Pattern-Swipe-Deck#apply-with-a-note) |
+| 11 | My applications | [11-my-applications.png](docs/design/screens/img/11-my-applications.png) | [feedback states](Pattern-Feedback-States#application-status-chips), [confirmations](Pattern-Confirmations) |
+| 12 | Explore by vibe (later) | [12-explore-by-vibe.png](docs/design/screens/img/12-explore-by-vibe.png) | Not in the MVP; see [decisions](Design-Decisions) DD-13 |
+| 13 | Browse and search projects | [13-browse-and-search-projects.png](docs/design/screens/img/13-browse-and-search-projects.png) | [navigation](Pattern-Navigation) |
+| 14 | Project detail | [14-project-detail.png](docs/design/screens/img/14-project-detail.png) | |
+
+## Owner
+| # | Screen | Wireframe | Pattern |
+|---|---|---|---|
+| 15 | My projects | [15-my-projects.png](docs/design/screens/img/15-my-projects.png) | [navigation](Pattern-Navigation#desktop-sidebar-modes) |
+| 16 | Create or edit a project | [16-create-or-edit-a-project.png](docs/design/screens/img/16-create-or-edit-a-project.png) | [forms](Pattern-Forms#project-creation) |
+| 17 | Review queue | [17-review-queue.png](docs/design/screens/img/17-review-queue.png) | [review queue](Pattern-Review-Queue) |
+| 18 | Role filled toast | [18-role-filled-toast.png](docs/design/screens/img/18-role-filled-toast.png) | [feedback states](Pattern-Feedback-States#role-filled) |
+| 19 | It's a Team! | [19-it-s-a-team-celebration.png](docs/design/screens/img/19-it-s-a-team-celebration.png) | [feedback states](Pattern-Feedback-States#its-a-team) |
+| 20 | Delete role | [20-delete-unfillable-role-confirmation.png](docs/design/screens/img/20-delete-unfillable-role-confirmation.png) | [confirmations](Pattern-Confirmations) |
+
+## Team
+| # | Screen | Wireframe | Pattern |
+|---|---|---|---|
+| 21 | Teams list | [21-teams-list.png](docs/design/screens/img/21-teams-list.png) | [navigation](Pattern-Navigation) |
+| 22 | Team chat | [22-team-chat.png](docs/design/screens/img/22-team-chat.png) | |
+| 23 | Team page | [23-team-page.png](docs/design/screens/img/23-team-page.png) | |
+
+## Me
+| # | Screen | Wireframe | Pattern |
+|---|---|---|---|
+| 24 | Profile | [24-profile.png](docs/design/screens/img/24-profile.png) | [profile strength](Component-ProfileStrength), [forms](Pattern-Forms) |
+| 25 | Settings | [25-settings.png](docs/design/screens/img/25-settings.png) | [navigation](Pattern-Navigation#desktop-sidebar-modes), [confirmations](Pattern-Confirmations) |
+
+## When a wireframe and a doc disagree
+The pattern and component docs win on behaviour and styling; the wireframe wins on layout and content. Fix whichever is wrong in your pull request, and say so in its description.
+
+---
+
+_Source: [docs/design/screens/README.md](https://github.com/season101/teammatch/blob/main/docs/design/screens/README.md). Edit it there: changes made in the wiki are overwritten on the next sync._

@@ -29,6 +29,43 @@
 - [ADR 0005 Self contained stack with manual deploy](ADR-0005-Self-contained-stack-with-manual-deploy)
 - [ADR 0006 PWA first native mobile later](ADR-0006-PWA-first-native-mobile-later)
 
+**Design system**
+- [Design System](Design-System)
+- [Design Principles](Design-Principles)
+- [Design Color](Design-Color)
+- [Design Typography](Design-Typography)
+- [Design Layout](Design-Layout)
+- [Design Shape Depth Motion](Design-Shape-Depth-Motion)
+- [Design Accessibility](Design-Accessibility)
+- [Design Screens](Design-Screens)
+- [Design User Flows](Design-User-Flows)
+- [Design Process](Design-Process)
+- [Design Decisions](Design-Decisions)
+
+**Design components**
+- [Design Components](Design-Components)
+- [Component Button](Component-Button)
+- [Component ActionButton](Component-ActionButton)
+- [Component Chip](Component-Chip)
+- [Component MatchBadge](Component-MatchBadge)
+- [Component TeamStrip](Component-TeamStrip)
+- [Component ProfileStrength](Component-ProfileStrength)
+- [Component Tabs](Component-Tabs)
+- [Component Modal](Component-Modal)
+- [Component Toast](Component-Toast)
+- [Component RoleCard](Component-RoleCard)
+- [Component ApplicantCard](Component-ApplicantCard)
+- [Component Form Fields](Component-Form-Fields)
+- [Component EmptyState](Component-EmptyState)
+
+**Design patterns**
+- [Pattern Navigation](Pattern-Navigation)
+- [Pattern Swipe Deck](Pattern-Swipe-Deck)
+- [Pattern Review Queue](Pattern-Review-Queue)
+- [Pattern Forms](Pattern-Forms)
+- [Pattern Confirmations](Pattern-Confirmations)
+- [Pattern Feedback States](Pattern-Feedback-States)
+
 **Operations**
 - [Deploy Runbook](Deploy-Runbook)
 - [GitHub Setup](GitHub-Setup)
