@@ -18,6 +18,7 @@
 - [Architecture Overview](Architecture-Overview)
 - [Data Model](Data-Model)
 - [Main Flows](Main-Flows)
+- [Google Sign In](Google-Sign-In)
 - [API Contract](API-Contract)
 - [API Create Project](API-Create-Project)
 - [API Roles and Projects](API-Roles-and-Projects)
@@ -31,6 +32,7 @@
 - [ADR 0004 Single origin routing through Traefik](ADR-0004-Single-origin-routing-through-Traefik)
 - [ADR 0005 Self contained stack with manual deploy](ADR-0005-Self-contained-stack-with-manual-deploy)
 - [ADR 0006 PWA first native mobile later](ADR-0006-PWA-first-native-mobile-later)
+- [ADR 0007 Google sign in trusts only LA Tech s Google Workspace](ADR-0007-Google-sign-in-trusts-only-LA-Tech-s-Google-Workspace)
 
 **Design system**
 - [Design System](Design-System)
