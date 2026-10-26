@@ -141,7 +141,7 @@ These paths are not in the api router prefixes, so they are only reached inside 
 
 Other healthchecks: `pg_isready` for db, `redis-cli ping` for redis, `wget 127.0.0.1:9333/cluster/status` for SeaweedFS, `wget /` for web. `web` waits for `api` healthy, `api` waits for `db`, `redis`, `storage` healthy and `migrate` completed.
 
-Deploy steps are in [cicd.md](CI-CD-and-Branching#manual-deploy).
+Deploys run from the release workflow, see [cicd.md](CI-CD-and-Branching#deploy-githubworkflowsdeployyml). The runbook and the manual fallback are in [deploy/README.md](Deploy-Runbook#upgrade-to-a-new-version).
 
 ---
 
