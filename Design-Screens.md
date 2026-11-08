@@ -55,6 +55,21 @@ Wireframes for every screen at phone (375px) and desktop (1440px), with their ke
 | 24 | Profile | [24-profile.png](docs/design/screens/img/24-profile.png) | [profile strength](Component-ProfileStrength), [forms](Pattern-Forms) |
 | 25 | Settings | [25-settings.png](docs/design/screens/img/25-settings.png) | [navigation](Pattern-Navigation#desktop-sidebar-modes), [confirmations](Pattern-Confirmations) |
 
+## Commit flow (planned)
+Full-colour mockups for [F4-10](Product-Backlog#f4-10-commit-to-one-offer-api) and [F4-11](Product-Backlog#f4-11-commit-to-one-offer-screens), unlike the greyscale wireframes above. Phone is 390px wide and desktop is 1280px. To build them, read the [commit flow](Pattern-Commit-Flow) guide.
+
+| # | Screen | Phone | Desktop |
+|---|---|---|---|
+| 26 | Discover with offers | [dark](docs/design/screens/img/26-discover-offers-phone-dark.png), [light](docs/design/screens/img/26-discover-offers-phone-light.png) | [dark](docs/design/screens/img/26-discover-offers-desktop-dark.png), [light](docs/design/screens/img/26-discover-offers-desktop-light.png) |
+| 27 | Offers list | [dark](docs/design/screens/img/27-offers-list-phone-dark.png), [light](docs/design/screens/img/27-offers-list-phone-light.png) | [dark](docs/design/screens/img/27-offers-list-desktop-dark.png), [light](docs/design/screens/img/27-offers-list-desktop-light.png) |
+| 28 | Final confirm | [dark](docs/design/screens/img/28-final-confirm-phone-dark.png), [light](docs/design/screens/img/28-final-confirm-phone-light.png) | [dark](docs/design/screens/img/28-final-confirm-desktop-dark.png), [light](docs/design/screens/img/28-final-confirm-desktop-light.png) |
+| 29 | Decline offer | [dark](docs/design/screens/img/29-decline-offer-phone-dark.png), [light](docs/design/screens/img/29-decline-offer-phone-light.png) | [dark](docs/design/screens/img/29-decline-offer-desktop-dark.png), [light](docs/design/screens/img/29-decline-offer-desktop-light.png) |
+| 30 | Commit blocked | [dark](docs/design/screens/img/30-commit-blocked-phone-dark.png), [light](docs/design/screens/img/30-commit-blocked-phone-light.png) | [dark](docs/design/screens/img/30-commit-blocked-desktop-dark.png), [light](docs/design/screens/img/30-commit-blocked-desktop-light.png) |
+| 31 | After committing | [dark](docs/design/screens/img/31-after-committing-phone-dark.png), [light](docs/design/screens/img/31-after-committing-phone-light.png) | [dark](docs/design/screens/img/31-after-committing-desktop-dark.png), [light](docs/design/screens/img/31-after-committing-desktop-light.png) |
+| 32 | Deck closed | [dark](docs/design/screens/img/32-deck-closed-phone-dark.png), [light](docs/design/screens/img/32-deck-closed-phone-light.png) | [dark](docs/design/screens/img/32-deck-closed-desktop-dark.png), [light](docs/design/screens/img/32-deck-closed-desktop-light.png) |
+| 33 | Offer sent (owner) | [dark](docs/design/screens/img/33-offer-sent-phone-dark.png), [light](docs/design/screens/img/33-offer-sent-phone-light.png) | [dark](docs/design/screens/img/33-offer-sent-desktop-dark.png), [light](docs/design/screens/img/33-offer-sent-desktop-light.png) |
+| 34 | Candidate committed (owner) | [dark](docs/design/screens/img/34-candidate-committed-phone-dark.png), [light](docs/design/screens/img/34-candidate-committed-phone-light.png) | [dark](docs/design/screens/img/34-candidate-committed-desktop-dark.png), [light](docs/design/screens/img/34-candidate-committed-desktop-light.png) |
+
 ## When a wireframe and a doc disagree
 The pattern and component docs win on behaviour and styling; the wireframe wins on layout and content. Fix whichever is wrong in your pull request, and say so in its description.
 

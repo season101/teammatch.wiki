@@ -70,6 +70,7 @@
 - [Pattern Forms](Pattern-Forms)
 - [Pattern Confirmations](Pattern-Confirmations)
 - [Pattern Feedback States](Pattern-Feedback-States)
+- [Pattern Commit Flow](Pattern-Commit-Flow)
 
 **Operations**
 - [Deploy Runbook](Deploy-Runbook)

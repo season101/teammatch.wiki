@@ -21,7 +21,7 @@ The system is built in layers. Each layer only uses the ones above it.
 | Tokens | Every raw value, in one machine-readable file | [tokens.json](https://github.com/season101/teammatch/blob/main/docs/design/tokens.json) |
 | Components | Reusable UI pieces: anatomy, props, states, do and don't | [components/](Design-Components) |
 | Patterns | How components combine for a job: the deck, review, forms, confirmations | [patterns/](https://github.com/season101/teammatch/tree/main/docs/design/patterns) |
-| Screens | Wireframes for all 25 screens, plus the main flows | [screens/](Design-Screens) |
+| Screens | Wireframes for 25 screens, mockups for the 9 planned commit flow screens, plus the main flows | [screens/](Design-Screens) |
 | Process | How we change the system, review UI work and keep it consistent | [process.md](Design-Process) |
 | Decisions | Why things are the way they are | [decisions.md](Design-Decisions) |
 
@@ -43,7 +43,7 @@ The system is built in layers. Each layer only uses the ones above it.
 
 1. **Lime means yes.** `apply` is only for apply, matched skills, filled seats and progress. Nothing else is lime.
 2. **One CTA per view.** The primary button is a white pill on dark and an ink pill on light. Violet is never a button fill.
-3. **The safe choice is the primary button** in every confirmation. Destructive actions are red text, never a filled red button.
+3. **The safe choice is the primary button** in every confirmation, with one planned exception: the commit dialog ([DD-34](Design-Decisions)). Destructive actions are red text, never a filled red button.
 4. **Every swipe has a button, and every button has a key.** Dragging is never the only way to do something.
 5. **Show the team filling up.** Anywhere a project appears, show how many seats are filled.
 6. **Use tokens.** No hex values, pixel values or durations in components that aren't in [tokens.json](https://github.com/season101/teammatch/blob/main/docs/design/tokens.json).
