@@ -13,6 +13,7 @@
 - [Sprint Plan](Sprint-Plan)
 - [Team Roles](Team-Roles)
 - [Sprint 1 Report](Sprint-1-Report)
+- [Sprint 2 Report](Sprint-2-Report)
 
 **Architecture**
 - [Architecture Overview](Architecture-Overview)
