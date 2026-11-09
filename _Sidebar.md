@@ -72,6 +72,7 @@
 - [Pattern Confirmations](Pattern-Confirmations)
 - [Pattern Feedback States](Pattern-Feedback-States)
 - [Pattern Commit Flow](Pattern-Commit-Flow)
+- [Pattern Account Paths](Pattern-Account-Paths)
 
 **Operations**
 - [Deploy Runbook](Deploy-Runbook)

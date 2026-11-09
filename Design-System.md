@@ -21,7 +21,7 @@ The system is built in layers. Each layer only uses the ones above it.
 | Tokens | Every raw value, in one machine-readable file | [tokens.json](https://github.com/season101/teammatch/blob/main/docs/design/tokens.json) |
 | Components | Reusable UI pieces: anatomy, props, states, do and don't | [components/](Design-Components) |
 | Patterns | How components combine for a job: the deck, review, forms, confirmations | [patterns/](https://github.com/season101/teammatch/tree/main/docs/design/patterns) |
-| Screens | Wireframes for 25 screens, mockups for the 9 planned commit flow screens, plus the main flows | [screens/](Design-Screens) |
+| Screens | Wireframes for 37 screens, mockups for the 21 planned commit flow and account screens, plus the main flows | [screens/](Design-Screens) |
 | Process | How we change the system, review UI work and keep it consistent | [process.md](Design-Process) |
 | Decisions | Why things are the way they are | [decisions.md](Design-Decisions) |
 
