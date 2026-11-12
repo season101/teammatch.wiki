@@ -55,7 +55,7 @@ Wireframes for every screen at phone (375px) and desktop (1440px), with their ke
 | 24 | Profile | [24-profile.png](docs/design/screens/img/24-profile.png) | [profile strength](Component-ProfileStrength), [forms](Pattern-Forms) |
 | 25 | Settings | [25-settings.png](docs/design/screens/img/25-settings.png) | [navigation](Pattern-Navigation#desktop-nav-column-and-list-column), [confirmations](Pattern-Confirmations) |
 
-## Commit flow (planned)
+## Commit flow
 Full-colour mockups for [F4-10](Product-Backlog#f4-10-commit-to-one-offer-api) and [F4-11](Product-Backlog#f4-11-commit-to-one-offer-screens), unlike the greyscale wireframes above. Phone is 390px wide and desktop is 1280px. To build them, read the [commit flow](Pattern-Commit-Flow) guide.
 
 | # | Screen | Phone | Desktop |
